@@ -1,0 +1,17 @@
+p,h2{
+    background-color: aqua;
+    color: rgb(0, 0, 0);
+}
+
+p:hover{
+    background-color: rgb(255, 0, 0);
+    font-size: x-small;
+}
+p::selection{
+    background-color: blueviolet;
+    font-size: xx-large;
+}
+p:nth-child(2){
+    background-color: aquamarine;
+    font-size: medium;
+}
